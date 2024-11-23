@@ -9,5 +9,4 @@ ElementID: `hudman:velocity_vector`<br>
 stringOptions:
 - `doTooltip`: renders a tool tip background
 
-
-![player's velocity]("/Assets/ElementPortraits/Utestd.png")
+<img src="/Assets/ElementPortraits/Utestd.png?raw=true" alt="player's velocity" height="170px">

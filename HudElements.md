@@ -9,4 +9,4 @@ ElementID: `hudman:velocity_vector`<br>
 stringOptions:
 - `doTooltip`: renders a tool tip background
 
-<img src="/Assets/ElementPortraits/Utestd.png?raw=true" alt="player's velocity" height="170px">
+![player's velocity]("https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/Utestd.png")

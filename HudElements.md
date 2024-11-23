@@ -10,4 +10,4 @@ stringOptions:
 - `doTooltip`: renders a tool tip background
 
 
-![player's velocity]("Assets/ElementPortraits/Utestd.png")
+![player's velocity]("/Assets/ElementPortraits/Utestd.png")

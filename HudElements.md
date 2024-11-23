@@ -39,7 +39,7 @@ stringOptions:
 
 
 ## FPS
-This puts a compass text on your screen
+This puts a FPS on your screen
 <br>
 ElementID: `hudman:fps`<br>
 stringOptions:

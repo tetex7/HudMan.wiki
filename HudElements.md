@@ -47,4 +47,17 @@ stringOptions:
 
 ![FPS Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/fps.png)
 ***
+
+
+## Coordinates
+This puts a Coordinates on your screen
 <br>
+ElementID: `hudman:fps`<br>
+stringOptions:
+- `""X:%X%, Y:%Y%, Z:%Z%""`: A customizable string of how you want your coordinates to be displayed
+
+![Coordinates Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/coords.png)
+***
+<br>
+
+

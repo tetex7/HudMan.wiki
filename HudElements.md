@@ -36,4 +36,15 @@ stringOptions:
 
 ![Compass Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/compass.png)
 ***
+
+
+## FPS
+This puts a compass text on your screen
+<br>
+ElementID: `hudman:fps`<br>
+stringOptions:
+- No configuration options for this one
+
+![FPS Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/fps.png)
+***
 <br>

@@ -24,4 +24,16 @@ stringOptions:
 
 ![text Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/text.png)
 ***
+
+
+## Compass
+This puts a compass text on your screen
+<br>
+ElementID: `hudman:compass`<br>
+stringOptions:
+- `raw`: We'll display the degrees you'r the face
+- `!center`: We'll not center this horizontally in the screen
+
+![Compass Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/compass.png)
+***
 <br>

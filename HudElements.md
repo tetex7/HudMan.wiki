@@ -9,4 +9,19 @@ ElementID: `hudman:velocity_vector`<br>
 stringOptions:
 - `doTooltip`: renders a tool tip background
 
-![player's velocity](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/Utestd.png)
+![player's velocity](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/velocity_vector.png)
+
+***
+
+
+## Text
+This puts text on your screen
+<br>
+ElementID: `hudman:text`<br>
+stringOptions:
+- text to put on the screen
+- `center`: We'll center this horizontally in the screen
+
+![text Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/text.png)
+***
+<br>

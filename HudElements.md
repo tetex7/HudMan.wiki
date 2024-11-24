@@ -24,7 +24,7 @@ stringOptions:
 
 Qlang tags:
 - `%USER%`: Minecraft username
-- Standard Tag library is enabled
+- [Standard Tag](https://github.com/tetex7/HudMan/wiki/QLang#standard-tag-library) library is enabled
 
 ![text Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/text.png)
 ***

@@ -19,8 +19,12 @@ This puts text on your screen
 <br>
 ElementID: `hudman:text`<br>
 stringOptions:
-- text to put on the screen
+- text to put on the screen Is live parsed with Qlang
 - `center`: We'll center this horizontally in the screen
+
+Qlang tag:
+- `%USER%`: Minecraft username
+- Standard Tag library is enabled
 
 ![text Element](https://github.com/tetex7/HudMan/blob/master/.repoAssets/ElementPortraits/text.png)
 ***

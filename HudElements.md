@@ -22,7 +22,7 @@ stringOptions:
 - text to put on the screen Is live parsed with Qlang
 - `center`: We'll center this horizontally in the screen
 
-Qlang tag:
+Qlang tags:
 - `%USER%`: Minecraft username
 - Standard Tag library is enabled
 

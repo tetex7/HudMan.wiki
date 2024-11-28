@@ -56,7 +56,7 @@ stringOptions:
 ## Coordinates
 This puts a Coordinates on your screen
 <br>
-ElementID: `hudman:coords`<br>
+ElementID: `hudman:cords`<br>
 stringOptions:
 - `"X:%X%, Y:%Y%, Z:%Z%"`: A customizable string of how you want your coordinates to be displayed
 

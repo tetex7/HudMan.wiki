@@ -1,6 +1,6 @@
 # HudPresets
 A interesting way to create a pseudo custom element using pre existing elements<br>
-This is work in progress documentation and this feature has not shipped yet<br>
+This is work in progress documentation and this feature Is very new<br>
 <br>
 File structure in your config folder<br>
 

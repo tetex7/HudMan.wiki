@@ -7,16 +7,16 @@ File structure in your config folder<br>
 ```
  ┌<Minecraft folder>
  └┐ 
-  ├ config
-  ├┬ HudmanPresents
-  │└┐
-  │ └┬ HudmanPresents
-  │  └┐
-  │   └┬ example
-  │    └┐
-  │     └ test.json
-  ├ hudmanPresets.json
-  └ hudman.json
+  └┬ config
+   ├┬ HudmanPresents
+   │└┐
+   │ └┬ HudmanPresents
+   │  └┐
+   │   └┬ example
+   │    └┐
+   │     └ test.json
+   ├ hudmanPresets.json
+   └ hudman.json
 ```
 ***
 <br>
